@@ -1,92 +1,35 @@
-# IKONIC Landing Page
+# IKONIC - Custom Web Design
 
-A pixel-perfect, responsive landing page built with HTML5 and TailwindCSS.
+**Live Demo**: [https://baisalikhan.github.io/custom-web-design/](https://baisalikhan.github.io/custom-web-design/)
+
+A modern landing page for IKONIC's web design services. Built with HTML5 and TailwindCSS.
 
 ## Features
 
-- **Responsive Design**: Mobile-first approach with TailwindCSS
-- **Semantic HTML5**: Proper section structure for SEO and accessibility
-- **Modern UI**: Clean, minimal design with smooth animations
-- **Mobile Navigation**: Hamburger menu with smooth transitions
-- **Accessibility**: ARIA labels, alt tags, and keyboard navigation
-- **Production Ready**: Optimized for performance and maintainability
+- Responsive design with mobile-first approach
+- Custom color scheme and typography
+- Full viewport height layout
+- Mobile hamburger navigation
+- Accessibility compliant
 
-## Structure
+## Tech Stack
 
-```
-├── index.html          # Main HTML file
-└── README.md          # Project documentation
-```
+- HTML5
+- TailwindCSS (CDN)
+- Vanilla JavaScript
 
-## Sections
+## Quick Start
 
-1. **Header**: Contact icons bar + navigation with logo and menu
-2. **Hero**: Main banner with call-to-action buttons
-3. **About**: Company information and story
-4. **Services**: Service offerings with icons
-5. **Portfolio**: Project showcase grid
-6. **Contact**: Contact form and information
-7. **Footer**: Links and company details
+1. Clone the repository
+2. Open `index.html` in your browser
+3. Customize content and branding
+4. Deploy to your hosting platform
 
-## Customization
+## Contact
 
-### Colors
-
-The page uses a custom color scheme defined in the Tailwind config:
-
-- Primary: `#240D4B` (Dark purple)
-- Secondary: `#6B46C1` (Medium purple)
-- Accent: `#F59E0B` (Amber)
-
-### Content
-
-Replace placeholder content in each section:
-
-- Logo and company name
-- Hero text and buttons
-- About section content
-- Service descriptions
-- Portfolio images
-- Contact information
-
-### Images
-
-Replace placeholder divs with actual images:
-
-- Company logo
-- About section image
-- Portfolio project images
-
-## Browser Support
-
-- Chrome (latest)
-- Firefox (latest)
-- Safari (latest)
-- Edge (latest)
-- Mobile browsers
-
-## Performance
-
-- TailwindCSS via CDN for fast loading
-- Optimized images (when added)
-- Minimal JavaScript for mobile menu
-- Semantic HTML for better SEO
-
-## Accessibility
-
-- ARIA labels for interactive elements
-- Alt tags for images
-- Keyboard navigation support
-- Screen reader friendly
-- High contrast colors
-
-## Usage
-
-1. Open `index.html` in a web browser
-2. Customize content and styling as needed
-3. Replace placeholder images with actual assets
-4. Deploy to your web server
+- **Email**: info@ikonic.com
+- **Phone**: +1 (234) 567-8900
 
 ## License
 
-This project is open source and available under the MIT License.
+MIT License
