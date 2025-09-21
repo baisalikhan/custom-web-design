@@ -40,7 +40,7 @@
     >
       <!-- Right Rectangle Shape -->
       <div
-        class="absolute right-0 top-0 w-1/2 h-[90vh] bg-[#41286C] rounded-bl-[350px] z-0"
+        class="absolute right-0 top-0 w-1/2 h-[95vh] bg-[#41286C] rounded-bl-[350px] z-0"
       ></div>
       <!-- Contact Icons Bar -->
       <div class="py-2 relative z-10">
@@ -213,10 +213,10 @@
 
       <!-- Hero Content -->
       <div
-        class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center xl:mx-[100px] lg:mx-[50px] mx-[20px] mx-auto mt-20"
+        class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center xl:mx-[100px] lg:mx-[50px] mx-[20px] mx-auto h-full"
       >
         <!-- Left Side Content -->
-        <div class="space-y-8">
+        <div class="space-y-8 h-full mt-72">
           <div>
             <h1 class="text-6xl lg:text-7xl font-bold mb-6 leading-tight">
               Ready To Go
@@ -237,14 +237,14 @@
           </p>
 
           <!-- CTA Buttons -->
-          <div class="flex flex-wrap gap-4 pt-4">
+          <div class="flex flex-wrap gap-4 pt-4 !mb-44">
             <button
-              class="light-green-bg text-black px-8 py-4 rounded-full font-semibold text-lg hover:opacity-90 transition-opacity"
+              class="light-green-bg text-black px-[36px] py-[16px] rounded-[11px] font-bold text-[19px] hover:opacity-90 transition-opacity"
             >
               Our Websites
             </button>
             <button
-              class="border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-purple-900 transition-colors"
+              class="border-2 border-white text-white px-[36px] py-[16px] rounded-[11px] font-bold text-[19px] hover:bg-white hover:text-purple-900 transition-colors"
             >
               Talk To Us
             </button>
@@ -273,120 +273,25 @@
 
         <!-- Right Side - Phone with Rotating Text -->
         <div class="relative flex justify-center items-center">
-          <!-- Light Green Circle Background -->
           <div
-            class="w-96 h-96 light-green-bg rounded-full relative flex items-center justify-center"
+            class="absolute !-bottom-[250px] left-0 rotate-text w-[681px] h-[681px]"
           >
-            <!-- Rotating Text Circle -->
-            <div class="absolute inset-0 rotate-text">
-              <svg class="w-full h-full" viewBox="0 0 200 200">
-                <defs>
-                  <path
-                    id="circle-path"
-                    d="M 100, 100 m -75, 0 a 75,75 0 1,1 150,0 a 75,75 0 1,1 -150,0"
-                  />
-                </defs>
-                <text
-                  class="text-sm font-bold fill-purple-900"
-                  style="font-size: 14px"
-                >
-                  <textPath href="#circle-path" startOffset="0%">
-                    Greenlight Digital • Greenlight Digital • Greenlight Digital
-                    •
-                  </textPath>
-                </text>
-              </svg>
-            </div>
+            <img
+              src="assets/images/backgrounds/component38.png"
+              alt="Rotating Text Circle"
+              class="w-[681px] h-[681px]"
+            />
+          </div>
 
-            <!-- Hand and Phone -->
-            <div class="phone-float relative z-10">
-              <!-- Hand holding phone mockup -->
-              <div class="relative">
-                <!-- Phone Screen -->
-                <div
-                  class="w-48 h-80 bg-black rounded-3xl p-1 shadow-2xl transform rotate-12"
-                >
-                  <div
-                    class="w-full h-full bg-purple-600 rounded-3xl relative overflow-hidden"
-                  >
-                    <!-- Phone Content -->
-                    <div class="p-6 text-white">
-                      <!-- Status Bar -->
-                      <div class="flex justify-between items-center mb-4">
-                        <span class="text-xs">9:41</span>
-                        <div class="flex gap-1">
-                          <div class="w-4 h-2 bg-white rounded-full"></div>
-                          <div class="w-1 h-2 bg-white rounded-full"></div>
-                          <div class="w-4 h-2 bg-white rounded-full"></div>
-                        </div>
-                      </div>
-
-                      <!-- App Header -->
-                      <div class="text-right mb-4">
-                        <span class="text-xs bg-purple-800 px-2 py-1 rounded"
-                          >HEALTHCARE</span
-                        >
-                        <div
-                          class="w-6 h-6 bg-white rounded mt-2 ml-auto"
-                        ></div>
-                      </div>
-
-                      <!-- Profile Image -->
-                      <div
-                        class="w-24 h-24 bg-gray-300 rounded-lg mb-4 mx-auto overflow-hidden"
-                      >
-                        <div
-                          class="w-full h-full bg-gradient-to-br from-teal-400 to-teal-600"
-                        ></div>
-                      </div>
-
-                      <!-- Content -->
-                      <h3 class="text-lg font-bold mb-2">
-                        Transforming Healthcare
-                      </h3>
-                      <h4 class="text-base mb-3">Together</h4>
-
-                      <p class="text-xs mb-4 opacity-80">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit,
-                        sed do eiusmod tempor incididunt
-                      </p>
-
-                      <!-- Buttons -->
-                      <button
-                        class="w-full bg-white text-purple-600 py-2 rounded-lg text-sm font-semibold mb-2"
-                      >
-                        Get Started
-                      </button>
-
-                      <button
-                        class="w-full border border-white text-white py-2 rounded-lg text-sm"
-                      >
-                        Learn More About Our Services
-                      </button>
-                    </div>
-                  </div>
-                </div>
-
-                <!-- Hand silhouette behind phone -->
-                <div
-                  class="absolute -bottom-20 -left-16 w-32 h-40 bg-amber-700 rounded-full transform -rotate-12 opacity-80"
-                  style="
-                    clip-path: polygon(
-                      30% 0%,
-                      70% 0%,
-                      85% 30%,
-                      100% 60%,
-                      90% 90%,
-                      70% 100%,
-                      30% 100%,
-                      10% 90%,
-                      0% 60%,
-                      15% 30%
-                    );
-                  "
-                ></div>
-              </div>
-            </div>
+          <!-- Hand and Phone -->
+          <div
+            class="absolute !-bottom-[160px] -left-[5px] z-10 w-[681px] h-[681px]"
+          >
+            <img
+              src="assets/images/mobileInHand.png"
+              alt="Hand holding phone"
+              class="h-[772px]"
+            />
           </div>
         </div>
       </div>
@@ -436,7 +341,7 @@
             class="card min-w-[280px] max-w-sm flex-shrink-0 bg-white shadow rounded-lg overflow-hidden"
           >
             <img
-              src="/assets/images/ourWebsites/web1.png"
+              src="assets/images/ourWebsites/web1.png"
               alt="Cagney's"
               class="w-full"
             />
@@ -450,7 +355,7 @@
             class="card min-w-[280px] max-w-sm flex-shrink-0 bg-white shadow rounded-lg overflow-hidden"
           >
             <img
-              src="/assets/images/ourWebsites/web2.png"
+              src="assets/images/ourWebsites/web2.png"
               alt="FPC Solutions"
               class="w-full"
             />
@@ -464,7 +369,7 @@
             class="card min-w-[280px] max-w-sm flex-shrink-0 bg-white shadow rounded-lg overflow-hidden"
           >
             <img
-              src="/assets/images/ourWebsites/web3.png"
+              src="assets/images/ourWebsites/web3.png"
               alt="Mamma Post Natal"
               class="w-full"
             />
@@ -478,7 +383,7 @@
             class="card min-w-[280px] max-w-sm flex-shrink-0 bg-white shadow rounded-lg overflow-hidden"
           >
             <img
-              src="/assets/images/ourWebsites/web4.png"
+              src="assets/images/ourWebsites/web4.png"
               alt="Inorlo"
               class="w-full"
             />
@@ -492,7 +397,7 @@
             class="card min-w-[280px] max-w-sm flex-shrink-0 bg-white shadow rounded-lg overflow-hidden"
           >
             <img
-              src="/assets/images/ourWebsites/web2.png"
+              src="assets/images/ourWebsites/web2.png"
               alt="FPC Solutions"
               class="w-full"
             />
@@ -506,7 +411,7 @@
             class="card min-w-[280px] max-w-sm flex-shrink-0 bg-white shadow rounded-lg overflow-hidden"
           >
             <img
-              src="/assets/images/ourWebsites/web3.png"
+              src="assets/images/ourWebsites/web3.png"
               alt="Mamma Post Natal"
               class="w-full"
             />
@@ -520,7 +425,7 @@
             class="card min-w-[280px] max-w-sm flex-shrink-0 bg-white shadow rounded-lg overflow-hidden"
           >
             <img
-              src="/assets/images/ourWebsites/web4.png"
+              src="assets/images/ourWebsites/web4.png"
               alt="Inorlo"
               class="w-full"
             />
@@ -545,25 +450,25 @@
           <div class="relative w-[320px] h-[450px]">
             <!-- Phone 1 -->
             <img
-              src="/assets/images/phones/phone1.png"
+              src="assets/images/phones/phone1.png"
               alt="App Screen 1"
               class="absolute w-40 md:w-44 lg:w-48 top-0 left-0 transform -rotate-6 shadow-xl rounded-xl"
             />
             <!-- Phone 2 -->
             <img
-              src="/assets/images/phones/phone2.png"
+              src="assets/images/phones/phone2.png"
               alt="App Screen 2"
               class="absolute w-40 md:w-44 lg:w-48 top-8 left-20 transform rotate-3 shadow-xl rounded-xl"
             />
             <!-- Phone 3 -->
             <img
-              src="/assets/images/phones/phone3.png"
+              src="assets/images/phones/phone3.png"
               alt="App Screen 3"
               class="absolute w-40 md:w-44 lg:w-48 top-20 left-10 transform -rotate-3 shadow-xl rounded-xl"
             />
             <!-- Phone 4 -->
             <img
-              src="/assets/images/phones/phone4.png"
+              src="assets/images/phones/phone4.png"
               alt="App Screen 4"
               class="absolute w-40 md:w-44 lg:w-48 top-32 left-32 transform rotate-6 shadow-xl rounded-xl"
             />
@@ -635,7 +540,7 @@
     <section class="relative w-full min-h-[100vh]">
       <!-- Background image -->
       <img
-        src="/assets/images/laptop.png"
+        src="assets/images/laptop.png"
         alt="Laptop with website"
         class="w-full h-full object-cover absolute inset-0"
       />
@@ -710,7 +615,7 @@
           <div class="flex items-start space-x-6 p-8 rounded-2xl card-shadow">
             <div class="flex justify-center items-center flex-shrink-0">
               <img
-                src="/assets/images/icons/fastTurnarounds.png"
+                src="assets/images/icons/fastTurnarounds.png"
                 alt="Fast Turnarounds Icon"
                 class="h-[80px]"
               />
@@ -730,7 +635,7 @@
           <div class="flex items-start space-x-6 p-8 rounded-2xl card-shadow">
             <div class="flex justify-center items-center flex-shrink-0">
               <img
-                src="/assets/images/icons/affordableOptions.png"
+                src="assets/images/icons/affordableOptions.png"
                 alt="Affordable Options Icon"
                 class="h-[80px]"
               />
@@ -749,7 +654,7 @@
           <div class="flex items-start space-x-6 p-8 rounded-2xl card-shadow">
             <div class="flex justify-center items-center flex-shrink-0">
               <img
-                src="/assets/images/icons/clearAndHonest.png"
+                src="assets/images/icons/clearAndHonest.png"
                 alt="Clear And Honest deliverables Icon"
                 class="h-[80px]"
               />
@@ -776,7 +681,7 @@
           <div class="relative">
             <!-- Founder Image with Shape-Outside -->
             <img
-              src="/assets/images/danielBrown.png"
+              src="assets/images/danielBrown.png"
               alt="Founder Image"
               class="founder-image h-[500px] md:h-[800px] lg:h-[1000px] lg:w-[800px] 2xl:h-full 2xl:w-[900px]"
             />
@@ -834,12 +739,12 @@
                   <!-- Signature -->
                   <div class="flex max-lg:flex-wrap mb-4">
                     <img
-                      src="/assets/images/danielSign.png"
+                      src="assets/images/danielSign.png"
                       alt="Signature"
                       class="h-12"
                     />
                     <img
-                      src="/assets/images/brownSign.png"
+                      src="assets/images/brownSign.png"
                       alt="Signature"
                       class="h-12"
                     />
@@ -903,7 +808,7 @@
           <div class="overflow-hidden">
             <div class="h-80 bg-[#EDEFBB]">
               <img
-                src="/assets/images/givingBack/familyAction.png"
+                src="assets/images/givingBack/familyAction.png"
                 alt="Family in action"
                 class="w-full h-full object-cover"
               />
@@ -923,7 +828,7 @@
           <div class="overflow-hidden">
             <div class="h-80">
               <img
-                src="/assets/images/givingBack/learningSupport.png"
+                src="assets/images/givingBack/learningSupport.png"
                 alt="Learning Support"
                 class="w-full h-full object-cover"
               />
@@ -943,7 +848,7 @@
           <div class="overflow-hidden">
             <div class="h-80">
               <img
-                src="/assets/images/givingBack/communitySupport.png"
+                src="assets/images/givingBack/communitySupport.png"
                 alt="Learning Support"
                 class="w-full h-full object-cover"
               />
@@ -977,13 +882,13 @@
             <div class="flex gap-3">
               <button id="prevBtn2" class="w-10 h-10">
                 <img
-                  src="/assets/images/icons/ion-arrow-back-circle.png"
+                  src="assets/images/icons/ion-arrow-back-circle.png"
                   alt="Left Arrow"
                 />
               </button>
               <button id="nextBtn2" class="w-10 h-10">
                 <img
-                  src="/assets/images/icons/ion-arrow-forward-circle.png"
+                  src="assets/images/icons/ion-arrow-forward-circle.png"
                   alt="Left Arrow"
                 />
               </button>
@@ -1011,19 +916,19 @@
               <!-- 5 Stars -->
               <div class="flex mb-6 text-green-400">
                 <svg class="w-8 h-8" fill="currentColor">
-                  <use href="/assets/images/icons/material-star.svg" />
+                  <use href="assets/images/icons/material-star.svg" />
                 </svg>
                 <svg class="w-8 h-8" fill="currentColor">
-                  <use href="/assets/images/icons/material-star.svg" />
+                  <use href="assets/images/icons/material-star.svg" />
                 </svg>
                 <svg class="w-8 h-8" fill="currentColor">
-                  <use href="/assets/images/icons/material-star.svg" />
+                  <use href="assets/images/icons/material-star.svg" />
                 </svg>
                 <svg class="w-8 h-8" fill="currentColor">
-                  <use href="/assets/images/icons/material-star.svg" />
+                  <use href="assets/images/icons/material-star.svg" />
                 </svg>
                 <svg class="w-8 h-8" fill="currentColor">
-                  <use href="/assets/images/icons/material-star.svg" />
+                  <use href="assets/images/icons/material-star.svg" />
                 </svg>
               </div>
 
@@ -1048,19 +953,19 @@
               <!-- 5 Stars -->
               <div class="flex mb-6 text-green-400">
                 <svg class="w-8 h-8" fill="currentColor">
-                  <use href="/assets/images/icons/material-star.svg" />
+                  <use href="assets/images/icons/material-star.svg" />
                 </svg>
                 <svg class="w-8 h-8" fill="currentColor">
-                  <use href="/assets/images/icons/material-star.svg" />
+                  <use href="assets/images/icons/material-star.svg" />
                 </svg>
                 <svg class="w-8 h-8" fill="currentColor">
-                  <use href="/assets/images/icons/material-star.svg" />
+                  <use href="assets/images/icons/material-star.svg" />
                 </svg>
                 <svg class="w-8 h-8" fill="currentColor">
-                  <use href="/assets/images/icons/material-star.svg" />
+                  <use href="assets/images/icons/material-star.svg" />
                 </svg>
                 <svg class="w-8 h-8" fill="currentColor">
-                  <use href="/assets/images/icons/material-star.svg" />
+                  <use href="assets/images/icons/material-star.svg" />
                 </svg>
               </div>
               <!-- Testimonial Text -->
@@ -1083,19 +988,19 @@
               <!-- 5 Stars -->
               <div class="flex mb-6 text-green-400">
                 <svg class="w-8 h-8" fill="currentColor">
-                  <use href="/assets/images/icons/material-star.svg" />
+                  <use href="assets/images/icons/material-star.svg" />
                 </svg>
                 <svg class="w-8 h-8" fill="currentColor">
-                  <use href="/assets/images/icons/material-star.svg" />
+                  <use href="assets/images/icons/material-star.svg" />
                 </svg>
                 <svg class="w-8 h-8" fill="currentColor">
-                  <use href="/assets/images/icons/material-star.svg" />
+                  <use href="assets/images/icons/material-star.svg" />
                 </svg>
                 <svg class="w-8 h-8" fill="currentColor">
-                  <use href="/assets/images/icons/material-star.svg" />
+                  <use href="assets/images/icons/material-star.svg" />
                 </svg>
                 <svg class="w-8 h-8" fill="currentColor">
-                  <use href="/assets/images/icons/material-star.svg" />
+                  <use href="assets/images/icons/material-star.svg" />
                 </svg>
               </div>
               <!-- Testimonial Text -->
@@ -1118,19 +1023,19 @@
               <!-- 5 Stars -->
               <div class="flex mb-6 text-green-400">
                 <svg class="w-8 h-8" fill="currentColor">
-                  <use href="/assets/images/icons/material-star.svg" />
+                  <use href="assets/images/icons/material-star.svg" />
                 </svg>
                 <svg class="w-8 h-8" fill="currentColor">
-                  <use href="/assets/images/icons/material-star.svg" />
+                  <use href="assets/images/icons/material-star.svg" />
                 </svg>
                 <svg class="w-8 h-8" fill="currentColor">
-                  <use href="/assets/images/icons/material-star.svg" />
+                  <use href="assets/images/icons/material-star.svg" />
                 </svg>
                 <svg class="w-8 h-8" fill="currentColor">
-                  <use href="/assets/images/icons/material-star.svg" />
+                  <use href="assets/images/icons/material-star.svg" />
                 </svg>
                 <svg class="w-8 h-8" fill="currentColor">
-                  <use href="/assets/images/icons/material-star.svg" />
+                  <use href="assets/images/icons/material-star.svg" />
                 </svg>
               </div>
               <!-- Testimonial Text -->
@@ -1207,7 +1112,7 @@
           <!-- Card 1: It's The Weekend -->
           <div class="card rounded-2xl overflow-hidden h-[415px] w-[415px]">
             <img
-              src="/assets/images/backgrounds/first.png"
+              src="assets/images/backgrounds/first.png"
               alt="It's The Weekend"
             />
           </div>
@@ -1215,7 +1120,7 @@
           <!-- Card 2: Greenlight -->
           <div class="card rounded-2xl overflow-hidden h-[415px] w-[415px]">
             <img
-              src="/assets/images/backgrounds/business.png"
+              src="assets/images/backgrounds/business.png"
               alt="Greenlight"
             />
           </div>
@@ -1226,7 +1131,7 @@
           >
             <!-- align-center -->
             <img
-              src="/assets/images/backgrounds/group370.png"
+              src="assets/images/backgrounds/group370.png"
               alt="Greenlight Digital Circle"
               class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"
             />
@@ -1235,7 +1140,7 @@
           <!-- Card 4: Physical Store -->
           <div class="card rounded-2xl overflow-hidden h-[415px] w-[415px]">
             <img
-              src="/assets/images/backgrounds/sign-mint.png"
+              src="assets/images/backgrounds/sign-mint.png"
               alt="Physical Store"
             />
           </div>
@@ -1421,7 +1326,7 @@
             <!-- Logo -->
             <div>
               <img
-                src="/assets/logo.png"
+                src="assets/logo.png"
                 alt="Greenlight Digital Logo"
                 class="w-[400px] h-[85px]"
               />
