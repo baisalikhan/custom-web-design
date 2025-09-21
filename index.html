@@ -1,0 +1,1771 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>IKONIC - Landing Page</title>
+    <meta
+      name="description"
+      content="A pixel-perfect, responsive landing page built with HTML5 and TailwindCSS"
+    />
+
+    <!-- TailwindCSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- Custom Tailwind Configuration -->
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            colors: {
+              primary: "#240D4B",
+              secondary: "#6B46C1",
+              accent: "#F59E0B",
+            },
+          },
+        },
+      };
+    </script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+
+    <!-- Custom CSS for additional styling -->
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body class="bg-gray-50 text-gray-900">
+    <!-- MAIN SECTION (Header + Hero Combined) -->
+    <section
+      id="home"
+      class="bg-primary text-white min-gith-screen flex flex-col relative"
+    >
+      <!-- Right Rectangle Shape -->
+      <div
+        class="absolute right-0 top-0 w-1/2 h-[90vh] bg-[#41286C] rounded-bl-[350px] z-0"
+      ></div>
+      <!-- Contact Icons Bar -->
+      <div class="py-2 relative z-10">
+        <div class="xl:mx-[100px] lg:mx-[50px] mx-[20px]">
+          <div class="flex justify-end items-center space-x-4 text-sm">
+            <!-- Phone -->
+            <a
+              href="tel:+1234567890"
+              class="flex items-center space-x-1 hover:text-accent transition-colors"
+              aria-label="Call us"
+            >
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M2 3a1 1 0 011-1h2.153a1 1 0 01.986.836l.74 4.435a1 1 0 01-.54 1.06l-1.548.773a11.037 11.037 0 006.105 6.105l.774-1.548a1 1 0 011.059-.54l4.435.74a1 1 0 01.836.986V17a1 1 0 01-1 1h-2C7.82 18 2 12.18 2 5V3z"
+                />
+              </svg>
+              <span>+1 (234) 567-8900</span>
+            </a>
+
+            <!-- Email -->
+            <a
+              href="mailto:info@ikonic.com"
+              class="flex items-center space-x-1 hover:text-accent transition-colors"
+              aria-label="Email us"
+            >
+              <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 20 20">
+                <path
+                  d="M2.003 5.884L10 9.882l7.997-3.998A2 2 0 0016 4H4a2 2 0 00-1.997 1.884z"
+                />
+                <path
+                  d="M18 8.118l-8 4-8-4V14a2 2 0 002 2h12a2 2 0 002-2V8.118z"
+                />
+              </svg>
+              <span>info@ikonic.com</span>
+            </a>
+
+            <!-- Social Media Icons -->
+            <div class="flex items-center space-x-3 ml-4">
+              <a
+                href="#"
+                class="hover:text-accent transition-colors"
+                aria-label="Facebook"
+              >
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="#"
+                class="hover:text-accent transition-colors"
+                aria-label="Twitter"
+              >
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M23.953 4.57a10 10 0 01-2.825.775 4.958 4.958 0 002.163-2.723c-.951.555-2.005.959-3.127 1.184a4.92 4.92 0 00-8.384 4.482C7.69 8.095 4.067 6.13 1.64 3.162a4.822 4.822 0 00-.666 2.475c0 1.71.87 3.213 2.188 4.096a4.904 4.904 0 01-2.228-.616v.06a4.923 4.923 0 003.946 4.827 4.996 4.996 0 01-2.212.085 4.936 4.936 0 004.604 3.417 9.867 9.867 0 01-6.102 2.105c-.39 0-.779-.023-1.17-.067a13.995 13.995 0 007.557 2.209c9.053 0 13.998-7.496 13.998-13.985 0-.21 0-.42-.015-.63A9.935 9.935 0 0024 4.59z"
+                  />
+                </svg>
+              </a>
+              <a
+                href="#"
+                class="hover:text-accent transition-colors"
+                aria-label="LinkedIn"
+              >
+                <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                  />
+                </svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Main Navigation -->
+      <nav class="relative z-10">
+        <div class="xl:mx-[100px] lg:mx-[50px] mx-[20px]">
+          <div class="flex justify-between items-center h-16">
+            <!-- Logo -->
+            <div class="flex-shrink max-md:w-[180px] max-sm:w-[140px]">
+              <img src="assets/logo.png" alt="IKONIC" />
+            </div>
+
+            <!-- Desktop Navigation Menu -->
+            <div class="hidden md:block">
+              <div class="ml-10 flex items-baseline space-x-8">
+                <a
+                  href="#home"
+                  class="text-white text-[19px] font-[800] hover:text-accent px-3 py-2 transition-colors"
+                  >Home</a
+                >
+                <a
+                  href="#"
+                  class="text-white text-[19px] font-[800] hover:text-accent px-3 py-2 transition-colors text-nowrap"
+                  >About Us</a
+                >
+                <a
+                  href="#"
+                  class="text-white text-[19px] font-[800] hover:text-accent px-3 py-2 transition-colors"
+                  >Services</a
+                >
+                <a
+                  href="#"
+                  class="bg-[#AEE9B6] text-[#032727] text-[19px] capitalize font-[850] px-6 py-2 rounded-lg hover:bg-yellow-500 transition-colors text-nowrap"
+                >
+                  Talk to Us
+                </a>
+              </div>
+            </div>
+
+            <!-- Mobile menu button -->
+            <div class="md:hidden">
+              <button
+                type="button"
+                class="mobile-menu-button bg-white bg-opacity-10 inline-flex items-center justify-center p-2 rounded-md text-gray-200 hover:text-white hover:bg-opacity-20 focus:outline-none focus:ring-2 focus:ring-inset focus:ring-accent"
+                aria-controls="mobile-menu"
+                aria-expanded="false"
+              >
+                <span class="sr-only">Open main menu</span>
+                <!-- Hamburger icon -->
+                <svg
+                  class="block h-6 w-6"
+                  xmlns="http://www.w3.org/2000/svg"
+                  fill="none"
+                  viewBox="0 0 24 24"
+                  stroke="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                    stroke-width="2"
+                    d="M4 6h16M4 12h16M4 18h16"
+                  />
+                </svg>
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <div class="md:hidden mobile-menu hidden" id="mobile-menu">
+          <div class="px-2 pt-2 pb-3 space-y-1 sm:px-3 bg-white bg-opacity-10">
+            <a
+              href="#home"
+              class="text-white block px-3 py-2 text-base font-medium"
+              >Home</a
+            >
+            <a
+              href="#"
+              class="text-gray-200 hover:text-accent block px-3 py-2 text-base font-medium"
+              >About</a
+            >
+            <a
+              href="#"
+              class="text-gray-200 hover:text-accent block px-3 py-2 text-base font-medium"
+              >Services</a
+            >
+            <a
+              href="#"
+              class="bg-[#AEE9B6] text-[#032727] text-[19px] capitalize font-[850] block px-3 py-2 text-base font-medium rounded-lg mt-4 text-center"
+            >
+              Talk to Us
+            </a>
+          </div>
+        </div>
+      </nav>
+
+      <!-- Hero Content -->
+      <div
+        class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center xl:mx-[100px] lg:mx-[50px] mx-[20px] mx-auto mt-20"
+      >
+        <!-- Left Side Content -->
+        <div class="space-y-8">
+          <div>
+            <h1 class="text-6xl lg:text-7xl font-bold mb-6 leading-tight">
+              Ready To Go
+            </h1>
+            <h2 class="text-3xl lg:text-4xl font-semibold light-green mb-8">
+              Smart and efficient websites
+            </h2>
+          </div>
+
+          <p class="text-xl text-gray-200 leading-relaxed max-w-lg">
+            We specialize in building high-quality, template-based websites that
+            save you time, energy, and money without sacrificing design or
+            functionality.
+          </p>
+
+          <p class="text-xl font-medium text-white">
+            Talk to us and we'll get you up and running!
+          </p>
+
+          <!-- CTA Buttons -->
+          <div class="flex flex-wrap gap-4 pt-4">
+            <button
+              class="light-green-bg text-black px-8 py-4 rounded-full font-semibold text-lg hover:opacity-90 transition-opacity"
+            >
+              Our Websites
+            </button>
+            <button
+              class="border-2 border-white text-white px-8 py-4 rounded-full font-semibold text-lg hover:bg-white hover:text-purple-900 transition-colors"
+            >
+              Talk To Us
+            </button>
+          </div>
+
+          <!-- Bottom Section -->
+          <div class="flex items-center gap-3 pt-8">
+            <div class="bounce-arrow">
+              <svg
+                class="w-6 h-6 text-gray-300"
+                fill="none"
+                stroke="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                  stroke-width="2"
+                  d="M19 14l-7 7m0 0l-7-7m7 7V3"
+                ></path>
+              </svg>
+            </div>
+            <span class="text-xl text-gray-300">Affordable options</span>
+          </div>
+        </div>
+
+        <!-- Right Side - Phone with Rotating Text -->
+        <div class="relative flex justify-center items-center">
+          <!-- Light Green Circle Background -->
+          <div
+            class="w-96 h-96 light-green-bg rounded-full relative flex items-center justify-center"
+          >
+            <!-- Rotating Text Circle -->
+            <div class="absolute inset-0 rotate-text">
+              <svg class="w-full h-full" viewBox="0 0 200 200">
+                <defs>
+                  <path
+                    id="circle-path"
+                    d="M 100, 100 m -75, 0 a 75,75 0 1,1 150,0 a 75,75 0 1,1 -150,0"
+                  />
+                </defs>
+                <text
+                  class="text-sm font-bold fill-purple-900"
+                  style="font-size: 14px"
+                >
+                  <textPath href="#circle-path" startOffset="0%">
+                    Greenlight Digital • Greenlight Digital • Greenlight Digital
+                    •
+                  </textPath>
+                </text>
+              </svg>
+            </div>
+
+            <!-- Hand and Phone -->
+            <div class="phone-float relative z-10">
+              <!-- Hand holding phone mockup -->
+              <div class="relative">
+                <!-- Phone Screen -->
+                <div
+                  class="w-48 h-80 bg-black rounded-3xl p-1 shadow-2xl transform rotate-12"
+                >
+                  <div
+                    class="w-full h-full bg-purple-600 rounded-3xl relative overflow-hidden"
+                  >
+                    <!-- Phone Content -->
+                    <div class="p-6 text-white">
+                      <!-- Status Bar -->
+                      <div class="flex justify-between items-center mb-4">
+                        <span class="text-xs">9:41</span>
+                        <div class="flex gap-1">
+                          <div class="w-4 h-2 bg-white rounded-full"></div>
+                          <div class="w-1 h-2 bg-white rounded-full"></div>
+                          <div class="w-4 h-2 bg-white rounded-full"></div>
+                        </div>
+                      </div>
+
+                      <!-- App Header -->
+                      <div class="text-right mb-4">
+                        <span class="text-xs bg-purple-800 px-2 py-1 rounded"
+                          >HEALTHCARE</span
+                        >
+                        <div
+                          class="w-6 h-6 bg-white rounded mt-2 ml-auto"
+                        ></div>
+                      </div>
+
+                      <!-- Profile Image -->
+                      <div
+                        class="w-24 h-24 bg-gray-300 rounded-lg mb-4 mx-auto overflow-hidden"
+                      >
+                        <div
+                          class="w-full h-full bg-gradient-to-br from-teal-400 to-teal-600"
+                        ></div>
+                      </div>
+
+                      <!-- Content -->
+                      <h3 class="text-lg font-bold mb-2">
+                        Transforming Healthcare
+                      </h3>
+                      <h4 class="text-base mb-3">Together</h4>
+
+                      <p class="text-xs mb-4 opacity-80">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit,
+                        sed do eiusmod tempor incididunt
+                      </p>
+
+                      <!-- Buttons -->
+                      <button
+                        class="w-full bg-white text-purple-600 py-2 rounded-lg text-sm font-semibold mb-2"
+                      >
+                        Get Started
+                      </button>
+
+                      <button
+                        class="w-full border border-white text-white py-2 rounded-lg text-sm"
+                      >
+                        Learn More About Our Services
+                      </button>
+                    </div>
+                  </div>
+                </div>
+
+                <!-- Hand silhouette behind phone -->
+                <div
+                  class="absolute -bottom-20 -left-16 w-32 h-40 bg-amber-700 rounded-full transform -rotate-12 opacity-80"
+                  style="
+                    clip-path: polygon(
+                      30% 0%,
+                      70% 0%,
+                      85% 30%,
+                      100% 60%,
+                      90% 90%,
+                      70% 100%,
+                      30% 100%,
+                      10% 90%,
+                      0% 60%,
+                      15% 30%
+                    );
+                  "
+                ></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Websites Section -->
+    <section class="xl:mx-[100px] lg:mx-[50px] mx-[20px] py-16">
+      <div class="flex items-center justify-between mb-6">
+        <h2 class="text-3xl md:text-4xl font-bold text-purple-900">
+          Our Websites
+        </h2>
+
+        <div class="flex items-center gap-4">
+          <button
+            id="prevBtn"
+            aria-label="previous"
+            class="p-2 rounded-full border border-gray-300 hover:bg-green-500 hover:text-white transition"
+          >
+            <!-- simple arrow -->
+            <span class="text-lg">←</span>
+          </button>
+
+          <button
+            id="nextBtn"
+            aria-label="next"
+            class="p-2 rounded-full border border-gray-300 hover:bg-green-500 hover:text-white transition"
+          >
+            <span class="text-lg">→</span>
+          </button>
+
+          <button
+            class="ml-6 px-4 py-2 bg-green-500 text-white font-medium rounded-lg hover:bg-green-600"
+          >
+            See More Websites
+          </button>
+        </div>
+      </div>
+
+      <div class="relative overflow-hidden">
+        <!-- flex container with gap (we read this gap in JS) -->
+        <div
+          id="slider"
+          class="flex gap-6 transition-transform duration-500 will-change-transform"
+        >
+          <!-- give each card a stable selector class "card" -->
+          <article
+            class="card min-w-[280px] max-w-sm flex-shrink-0 bg-white shadow rounded-lg overflow-hidden"
+          >
+            <img
+              src="/assets/images/ourWebsites/web1.png"
+              alt="Cagney's"
+              class="w-full"
+            />
+            <div class="p-4">
+              <h3 class="text-lg font-bold">Cagney's</h3>
+              <p class="text-gray-600 text-sm">Booking System | Hospitality</p>
+            </div>
+          </article>
+
+          <article
+            class="card min-w-[280px] max-w-sm flex-shrink-0 bg-white shadow rounded-lg overflow-hidden"
+          >
+            <img
+              src="/assets/images/ourWebsites/web2.png"
+              alt="FPC Solutions"
+              class="w-full"
+            />
+            <div class="p-4">
+              <h3 class="text-lg font-bold">FPC Solutions</h3>
+              <p class="text-gray-600 text-sm">E-Commerce | Industrial</p>
+            </div>
+          </article>
+
+          <article
+            class="card min-w-[280px] max-w-sm flex-shrink-0 bg-white shadow rounded-lg overflow-hidden"
+          >
+            <img
+              src="/assets/images/ourWebsites/web3.png"
+              alt="Mamma Post Natal"
+              class="w-full"
+            />
+            <div class="p-4">
+              <h3 class="text-lg font-bold">Mamma Post Natal</h3>
+              <p class="text-gray-600 text-sm">Brochure | Fitness</p>
+            </div>
+          </article>
+
+          <article
+            class="card min-w-[280px] max-w-sm flex-shrink-0 bg-white shadow rounded-lg overflow-hidden"
+          >
+            <img
+              src="/assets/images/ourWebsites/web4.png"
+              alt="Inorlo"
+              class="w-full"
+            />
+            <div class="p-4">
+              <h3 class="text-lg font-bold">Inorlo</h3>
+              <p class="text-gray-600 text-sm">E-Commerce | Technology</p>
+            </div>
+          </article>
+
+          <article
+            class="card min-w-[280px] max-w-sm flex-shrink-0 bg-white shadow rounded-lg overflow-hidden"
+          >
+            <img
+              src="/assets/images/ourWebsites/web2.png"
+              alt="FPC Solutions"
+              class="w-full"
+            />
+            <div class="p-4">
+              <h3 class="text-lg font-bold">FPC Solutions</h3>
+              <p class="text-gray-600 text-sm">E-Commerce | Industrial</p>
+            </div>
+          </article>
+
+          <article
+            class="card min-w-[280px] max-w-sm flex-shrink-0 bg-white shadow rounded-lg overflow-hidden"
+          >
+            <img
+              src="/assets/images/ourWebsites/web3.png"
+              alt="Mamma Post Natal"
+              class="w-full"
+            />
+            <div class="p-4">
+              <h3 class="text-lg font-bold">Mamma Post Natal</h3>
+              <p class="text-gray-600 text-sm">Brochure | Fitness</p>
+            </div>
+          </article>
+
+          <article
+            class="card min-w-[280px] max-w-sm flex-shrink-0 bg-white shadow rounded-lg overflow-hidden"
+          >
+            <img
+              src="/assets/images/ourWebsites/web4.png"
+              alt="Inorlo"
+              class="w-full"
+            />
+            <div class="p-4">
+              <h3 class="text-lg font-bold">Inorlo</h3>
+              <p class="text-gray-600 text-sm">E-Commerce | Technology</p>
+            </div>
+          </article>
+
+          <!-- add more cards as needed -->
+        </div>
+      </div>
+    </section>
+
+    <!-- Get your Website Section -->
+    <section class="bg-gray-50 py-16">
+      <div
+        class="container mx-auto px-6 lg:px-12 grid grid-cols-1 lg:grid-cols-2 items-center gap-12"
+      >
+        <!-- LEFT SIDE: Mobile Screens -->
+        <div class="relative flex justify-center lg:justify-start">
+          <div class="relative w-[320px] h-[450px]">
+            <!-- Phone 1 -->
+            <img
+              src="/assets/images/phones/phone1.png"
+              alt="App Screen 1"
+              class="absolute w-40 md:w-44 lg:w-48 top-0 left-0 transform -rotate-6 shadow-xl rounded-xl"
+            />
+            <!-- Phone 2 -->
+            <img
+              src="/assets/images/phones/phone2.png"
+              alt="App Screen 2"
+              class="absolute w-40 md:w-44 lg:w-48 top-8 left-20 transform rotate-3 shadow-xl rounded-xl"
+            />
+            <!-- Phone 3 -->
+            <img
+              src="/assets/images/phones/phone3.png"
+              alt="App Screen 3"
+              class="absolute w-40 md:w-44 lg:w-48 top-20 left-10 transform -rotate-3 shadow-xl rounded-xl"
+            />
+            <!-- Phone 4 -->
+            <img
+              src="/assets/images/phones/phone4.png"
+              alt="App Screen 4"
+              class="absolute w-40 md:w-44 lg:w-48 top-32 left-32 transform rotate-6 shadow-xl rounded-xl"
+            />
+          </div>
+        </div>
+
+        <!-- RIGHT SIDE: Text Content -->
+        <div>
+          <h2 class="text-3xl lg:text-4xl font-bold text-purple-900">
+            Get your website in <br />
+            <span class="text-green-500">three easy steps</span>
+          </h2>
+
+          <div class="mt-8 space-y-6">
+            <!-- Step 1 -->
+            <div class="flex items-start space-x-4">
+              <div class="bg-green-100 text-green-600 p-2 rounded-full">
+                <i class="fas fa-mouse-pointer"></i>
+              </div>
+              <div>
+                <h3 class="font-semibold text-purple-900">Select</h3>
+                <p class="text-gray-600 text-sm">
+                  From our library of professional-grade templates.
+                </p>
+              </div>
+            </div>
+
+            <!-- Step 2 -->
+            <div class="flex items-start space-x-4">
+              <div class="bg-green-100 text-green-600 p-2 rounded-full">
+                <i class="fas fa-cog"></i>
+              </div>
+              <div>
+                <h3 class="font-semibold text-purple-900">Customise</h3>
+                <p class="text-gray-600 text-sm">
+                  With brand-specific colors, fonts, and images to make the site
+                  uniquely yours.
+                </p>
+              </div>
+            </div>
+
+            <!-- Step 3 -->
+            <div class="flex items-start space-x-4">
+              <div class="bg-green-100 text-green-600 p-2 rounded-full">
+                <i class="fas fa-rocket"></i>
+              </div>
+              <div>
+                <h3 class="font-semibold text-purple-900">Launch</h3>
+                <p class="text-gray-600 text-sm">
+                  A website that’s ready to go live and drive results.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Button -->
+          <div class="mt-8">
+            <button
+              class="border-2 border-green-500 text-purple-900 px-6 py-2 rounded-md font-semibold hover:bg-green-500 hover:text-white transition"
+            >
+              Talk To Us
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us Section -->
+    <section class="relative w-full min-h-[100vh]">
+      <!-- Background image -->
+      <img
+        src="/assets/images/laptop.png"
+        alt="Laptop with website"
+        class="w-full h-full object-cover absolute inset-0"
+      />
+
+      <!-- Narrow green rectangle on the left -->
+      <div class="absolute inset-y-0 left-0 w-1/5 bg-green-200"></div>
+      <!-- Adjust w-1/5 → w-1/6, w-[15%], etc. depending on Figma -->
+
+      <!-- Content box -->
+      <div
+        class="relative container mx-auto px-6 lg:px-12 flex items-center min-h-[100vh]"
+      >
+        <div class="bg-white rounded-3xl shadow p-8 lg:p-12 max-w-lg z-10">
+          <h2
+            class="text-3xl lg:text-4xl font-bold text-purple-900 leading-snug"
+          >
+            We’re all about <br />
+            simplicity, speed <br />
+            and results
+          </h2>
+
+          <p class="mt-6 text-gray-700 text-base leading-relaxed">
+            Our unique approach combines pre-designed templates with
+            customisation options to match your brand’s unique identity. This
+            means you get a beautifully designed, fully responsive, and
+            optimised website faster than ever, with the confidence that
+            everything is crafted with intention and expertise.
+          </p>
+
+          <p class="mt-4 text-gray-700 text-base leading-relaxed">
+            We’re not just building websites; we’re powering up your online
+            presence
+            <span class="font-semibold text-gray-900"
+              >so you can focus on what you do best.</span
+            >
+          </p>
+
+          <!-- Buttons -->
+          <div class="mt-8 flex space-x-4">
+            <button
+              class="bg-purple-900 text-white px-6 py-2 rounded-md font-semibold hover:bg-purple-700 transition"
+            >
+              Find Out More
+            </button>
+            <button
+              class="border-2 border-green-500 text-purple-900 px-6 py-2 rounded-md font-semibold hover:bg-green-500 hover:text-white transition"
+            >
+              Talk To Us
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section
+      class="bg-[#240D4B] min-h-screen p-2 md:p-4 xl:p-8 overflow-hidden"
+    >
+      <div class="xl:mx-[100px] lg:mx-[50px] mx-[20px] w-full">
+        <!-- Header -->
+        <div class="mb-16">
+          <h1
+            class="text-white text-lg font-medium tracking-wide uppercase mb-8 opacity-90"
+          >
+            HERE'S WHAT TO EXPECT:
+          </h1>
+        </div>
+
+        <!-- Features Grid -->
+        <div class="space-y-12">
+          <!-- Fast Turnarounds -->
+          <div class="flex items-start space-x-6 p-8 rounded-2xl card-shadow">
+            <div class="flex justify-center items-center flex-shrink-0">
+              <img
+                src="/assets/images/icons/fastTurnarounds.png"
+                alt="Fast Turnarounds Icon"
+                class="h-[80px]"
+              />
+            </div>
+            <div>
+              <h2 class="text-4xl md:text-5xl font-bold text-[#AEE9B6] mb-3">
+                Fast Turnarounds
+              </h2>
+              <p class="text-white text-lg opacity-90 leading-relaxed">
+                Get your website live in record time without compromising on
+                quality.
+              </p>
+            </div>
+          </div>
+
+          <!-- Affordable Options -->
+          <div class="flex items-start space-x-6 p-8 rounded-2xl card-shadow">
+            <div class="flex justify-center items-center flex-shrink-0">
+              <img
+                src="/assets/images/icons/affordableOptions.png"
+                alt="Affordable Options Icon"
+                class="h-[80px]"
+              />
+            </div>
+            <div>
+              <h2 class="text-4xl md:text-5xl font-bold text-[#AEE9B6] mb-3">
+                Affordable Options
+              </h2>
+              <p class="text-white text-lg opacity-90 leading-relaxed">
+                High-end designs at prices that won't break the bank.
+              </p>
+            </div>
+          </div>
+
+          <!-- Clear And Honest deliverables -->
+          <div class="flex items-start space-x-6 p-8 rounded-2xl card-shadow">
+            <div class="flex justify-center items-center flex-shrink-0">
+              <img
+                src="/assets/images/icons/clearAndHonest.png"
+                alt="Clear And Honest deliverables Icon"
+                class="h-[80px]"
+              />
+            </div>
+            <div>
+              <h2 class="text-4xl md:text-5xl font-bold text-[#AEE9B6] mb-3">
+                Clear And Honest deliverables
+              </h2>
+              <p class="text-white text-lg opacity-90 leading-relaxed">
+                No jargon, no surprises—just exactly what you need.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Message from our Founder Section -->
+    <section
+      class="bg-[#240D4B] flex items-center justify-center p-2 md:p-4 xl:p-8"
+    >
+      <div class="xl:mx-[100px] lg:mx-[50px] mx-[20px] w-full">
+        <div class="card-bg shadow-2xl overflow-hidden content-wrapper">
+          <div class="relative">
+            <!-- Founder Image with Shape-Outside -->
+            <img
+              src="/assets/images/danielBrown.png"
+              alt="Founder Image"
+              class="founder-image h-[500px] md:h-[800px] lg:h-[1000px] lg:w-[800px] 2xl:h-full 2xl:w-[900px]"
+            />
+
+            <!-- Content flowing around the image -->
+            <div class="p-2 md:p-4 xl:p-8 lg:p-12 xl:p-16">
+              <!-- Green Tag -->
+              <div class="inline-block mb-6 max-md:mt-4">
+                <span
+                  class="bg-green-100 text-green-800 px-2 xl:px-8 py-2 xl:ml-[110px] rounded-full text-sm font-medium"
+                >
+                  A message from our founder
+                </span>
+              </div>
+
+              <!-- Main Heading -->
+              <h1
+                class="text-2xl leading-[30px] lg:text-4xl lg:leading-[50px] 2xl:text-[70px] 2xl:leading-[88px] xl:pl-[550px] font-bold text-gray-900 mb-8"
+              >
+                Greenlight was created to fix the pitfalls I've seen over my
+                <span class="text-purple-700">20 year career</span>
+              </h1>
+
+              <!-- Content Paragraphs -->
+              <div
+                class="space-y-6 mb-8 2xl:mr-[160px] xl:ml-[600px] 2xl:ml-[870px] text-justify text-gray-700 text-lg leading-relaxed"
+              >
+                <p>
+                  When I started this journey, I had one goal in mind: to
+                  simplify the process of building high-quality websites for
+                  businesses like yours. I've seen too many people overwhelmed
+                  by complicated tech, overblown costs, and endless delays—and I
+                  knew there had to be a better way.
+                </p>
+
+                <p>
+                  At Green Light Digital, we believe every business deserves a
+                  professional online presence without the stress. That's why we
+                  focus on speed, affordability, and transparency, delivering
+                  websites that not only look amazing but are ready to drive
+                  results.
+                </p>
+
+                <p class="font-semibold">
+                  Thank you for trusting us with your vision. We're excited to
+                  help you bring it to life!
+                </p>
+              </div>
+
+              <!-- Signature and Details -->
+              <div
+                class="flex flex-wrap flex-col sm:flex-row justify-between items-start sm:items-end"
+              >
+                <div>
+                  <!-- Signature -->
+                  <div class="flex max-lg:flex-wrap mb-4">
+                    <img
+                      src="/assets/images/danielSign.png"
+                      alt="Signature"
+                      class="h-12"
+                    />
+                    <img
+                      src="/assets/images/brownSign.png"
+                      alt="Signature"
+                      class="h-12"
+                    />
+                  </div>
+
+                  <!-- Name and Title -->
+                  <div>
+                    <h3 class="font-bold text-xl text-gray-900">
+                      Daniel Brown
+                    </h3>
+                    <p class="text-gray-600 text-lg">Founder & Director</p>
+                  </div>
+                </div>
+
+                <!-- CTA Button -->
+                <div class="mt-6 sm:mt-0">
+                  <button
+                    class="bg-purple-700 hover:bg-purple-800 text-white font-semibold px-8 py-3 rounded-lg text-lg transition-colors duration-200"
+                  >
+                    Get Started
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Giving Back Section -->
+    <section class="py-16 px-8">
+      <div class="xl:mx-[100px] lg:mx-[50px] mx-[20px]">
+        <!-- Header Section -->
+        <div
+          class="flex flex-col lg:flex-row justify-between items-start lg:items-center mb-16"
+        >
+          <div class="lg:max-w-2xl">
+            <h1
+              class="text-4xl lg:text-5xl xl:text-6xl font-bold text-purple-900 mb-6"
+            >
+              Greenlight giving back
+            </h1>
+            <p class="text-gray-700 text-lg lg:text-xl leading-relaxed">
+              First and foremost, we are business, but we are also doing our bit
+              to be the good guys! Here's how we're supporting the local
+              community.
+            </p>
+          </div>
+          <div class="mt-8 lg:mt-0">
+            <button
+              class="bg-purple-900 hover:bg-purple-800 text-white font-semibold px-8 py-3 rounded-lg text-lg transition-colors duration-200"
+            >
+              Find Out More
+            </button>
+          </div>
+        </div>
+
+        <!-- Cards Section -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Family In Action Card -->
+          <div class="overflow-hidden">
+            <div class="h-80 bg-[#EDEFBB]">
+              <img
+                src="/assets/images/givingBack/familyAction.png"
+                alt="Family in action"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="py-6">
+              <h3 class="text-xl font-bold text-gray-900 mb-3">
+                Family In Action
+              </h3>
+              <p class="text-gray-700 leading-relaxed">
+                We donate 1% of our profits to this vital charity, helping
+                families in need.
+              </p>
+            </div>
+          </div>
+
+          <!-- Learning Support Card -->
+          <div class="overflow-hidden">
+            <div class="h-80">
+              <img
+                src="/assets/images/givingBack/learningSupport.png"
+                alt="Learning Support"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="py-6">
+              <h3 class="text-xl font-bold text-gray-900 mb-3">
+                Learning Support
+              </h3>
+              <p class="text-gray-700 leading-relaxed">
+                We train and employ young adults with disabilities to build
+                confidence, develop web skills, and earn a meaningful income.
+              </p>
+            </div>
+          </div>
+
+          <!-- Community Support Card -->
+          <div class="overflow-hidden">
+            <div class="h-80">
+              <img
+                src="/assets/images/givingBack/communitySupport.png"
+                alt="Learning Support"
+                class="w-full h-full object-cover"
+              />
+            </div>
+            <div class="py-6">
+              <h3 class="text-xl font-bold text-gray-900 mb-3">
+                Community support
+              </h3>
+              <p class="text-gray-700 leading-relaxed">
+                We create free websites for businesses in need, keeping them
+                online and operational during challenging times.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="bg-gray-50 py-16 px-8">
+      <div class="xl:mx-[100px] lg:mx-[50px] mx-[20px]">
+        <!-- Header Section -->
+        <div class="flex justify-between items-center mb-12">
+          <div class="flex items-center gap-6">
+            <h1
+              class="text-4xl lg:text-5xl xl:text-6xl font-bold text-purple-900"
+            >
+              What our clients say
+            </h1>
+            <!-- Navigation Buttons -->
+            <div class="flex gap-3">
+              <button id="prevBtn2" class="w-10 h-10">
+                <img
+                  src="/assets/images/icons/ion-arrow-back-circle.png"
+                  alt="Left Arrow"
+                />
+              </button>
+              <button id="nextBtn2" class="w-10 h-10">
+                <img
+                  src="/assets/images/icons/ion-arrow-forward-circle.png"
+                  alt="Left Arrow"
+                />
+              </button>
+            </div>
+          </div>
+          <div>
+            <button
+              class="bg-purple-900 hover:bg-purple-800 text-white font-semibold px-8 py-3 rounded-lg text-lg transition-colors duration-200"
+            >
+              Read More Reviews
+            </button>
+          </div>
+        </div>
+
+        <!-- Testimonials Carousel -->
+        <div class="relative overflow-hidden">
+          <div
+            id="testimonialContainer"
+            class="flex transition-transform duration-500 ease-in-out gap-8"
+          >
+            <!-- Testimonial Card 1 -->
+            <div
+              class="flex-none w-full md:w-1/2 lg:w-1/3 bg-[#240D4B] rounded-3xl p-8 text-white"
+            >
+              <!-- 5 Stars -->
+              <div class="flex mb-6 text-green-400">
+                <svg class="w-8 h-8" fill="currentColor">
+                  <use href="/assets/images/icons/material-star.svg" />
+                </svg>
+                <svg class="w-8 h-8" fill="currentColor">
+                  <use href="/assets/images/icons/material-star.svg" />
+                </svg>
+                <svg class="w-8 h-8" fill="currentColor">
+                  <use href="/assets/images/icons/material-star.svg" />
+                </svg>
+                <svg class="w-8 h-8" fill="currentColor">
+                  <use href="/assets/images/icons/material-star.svg" />
+                </svg>
+                <svg class="w-8 h-8" fill="currentColor">
+                  <use href="/assets/images/icons/material-star.svg" />
+                </svg>
+              </div>
+
+              <!-- Testimonial Text -->
+              <p class="text-lg leading-relaxed mb-8">
+                Green Light Digital took my website to the next level in record
+                time! The design options were fantastic, and the customization
+                process was so smooth. Now, my site looks polished and
+                professional, and I didn't have to break the bank. Highly
+                recommend!
+              </p>
+              <!-- Author -->
+              <p class="text-green-400 font-medium">
+                - Alex P, Small Business Owner
+              </p>
+            </div>
+
+            <!-- Testimonial Card 2 -->
+            <div
+              class="flex-none w-full md:w-1/2 lg:w-1/3 bg-[#240D4B] rounded-3xl p-8 text-white"
+            >
+              <!-- 5 Stars -->
+              <div class="flex mb-6 text-green-400">
+                <svg class="w-8 h-8" fill="currentColor">
+                  <use href="/assets/images/icons/material-star.svg" />
+                </svg>
+                <svg class="w-8 h-8" fill="currentColor">
+                  <use href="/assets/images/icons/material-star.svg" />
+                </svg>
+                <svg class="w-8 h-8" fill="currentColor">
+                  <use href="/assets/images/icons/material-star.svg" />
+                </svg>
+                <svg class="w-8 h-8" fill="currentColor">
+                  <use href="/assets/images/icons/material-star.svg" />
+                </svg>
+                <svg class="w-8 h-8" fill="currentColor">
+                  <use href="/assets/images/icons/material-star.svg" />
+                </svg>
+              </div>
+              <!-- Testimonial Text -->
+              <p class="text-lg leading-relaxed mb-8">
+                The Green Light team is incredible! They guided me through every
+                step of the process, from selecting a template to launching my
+                site. I now have a beautiful, functional website that perfectly
+                represents my brand. Couldn't be happier!
+              </p>
+              <!-- Author -->
+              <p class="text-green-400 font-medium">
+                - Jenna R, Small Business Owner
+              </p>
+            </div>
+
+            <!-- Testimonial Card 3 -->
+            <div
+              class="flex-none w-full md:w-1/2 lg:w-1/3 bg-[#240D4B] rounded-3xl p-8 text-white"
+            >
+              <!-- 5 Stars -->
+              <div class="flex mb-6 text-green-400">
+                <svg class="w-8 h-8" fill="currentColor">
+                  <use href="/assets/images/icons/material-star.svg" />
+                </svg>
+                <svg class="w-8 h-8" fill="currentColor">
+                  <use href="/assets/images/icons/material-star.svg" />
+                </svg>
+                <svg class="w-8 h-8" fill="currentColor">
+                  <use href="/assets/images/icons/material-star.svg" />
+                </svg>
+                <svg class="w-8 h-8" fill="currentColor">
+                  <use href="/assets/images/icons/material-star.svg" />
+                </svg>
+                <svg class="w-8 h-8" fill="currentColor">
+                  <use href="/assets/images/icons/material-star.svg" />
+                </svg>
+              </div>
+              <!-- Testimonial Text -->
+              <p class="text-lg leading-relaxed mb-8">
+                Working with Green Light Digital was the best decision for my
+                business. They made web design easy, fast, and affordable, while
+                still giving me a custom feel. My site is stylish and efficient,
+                and the customer support was outstanding!
+              </p>
+              <!-- Author -->
+              <p class="text-green-400 font-medium">
+                - Ray T, Small Business Owner
+              </p>
+            </div>
+
+            <!-- Testimonial Card 4 (Additional for scrolling) -->
+            <div
+              class="flex-none w-full md:w-1/2 lg:w-1/3 bg-[#240D4B] rounded-3xl p-8 text-white"
+            >
+              <!-- 5 Stars -->
+              <div class="flex mb-6 text-green-400">
+                <svg class="w-8 h-8" fill="currentColor">
+                  <use href="/assets/images/icons/material-star.svg" />
+                </svg>
+                <svg class="w-8 h-8" fill="currentColor">
+                  <use href="/assets/images/icons/material-star.svg" />
+                </svg>
+                <svg class="w-8 h-8" fill="currentColor">
+                  <use href="/assets/images/icons/material-star.svg" />
+                </svg>
+                <svg class="w-8 h-8" fill="currentColor">
+                  <use href="/assets/images/icons/material-star.svg" />
+                </svg>
+                <svg class="w-8 h-8" fill="currentColor">
+                  <use href="/assets/images/icons/material-star.svg" />
+                </svg>
+              </div>
+              <!-- Testimonial Text -->
+              <p class="text-lg leading-relaxed mb-8">
+                Absolutely fantastic service! Green Light Digital exceeded all
+                my expectations. The team was professional, responsive, and
+                delivered exactly what they promised. My new website has already
+                increased my business significantly!
+              </p>
+              <!-- Author -->
+              <p class="text-green-400 font-medium">
+                - Sarah M, Small Business Owner
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bg-gray-50 p-8">
+      <div class="xl:mx-[100px] lg:mx-[50px] mx-[20px]">
+        <!-- Header Section -->
+        <div class="flex justify-between items-center mb-8">
+          <h1 class="text-4xl md:text-5xl font-bold text-purple-900">
+            Follow us on social media
+          </h1>
+
+          <!-- Social Media Icons -->
+          <div class="flex gap-4">
+            <div
+              class="social-icon w-12 h-12 bg-purple-700 rounded-lg flex items-center justify-center cursor-pointer"
+            >
+              <svg
+                class="w-6 h-6 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+                />
+              </svg>
+            </div>
+            <div
+              class="social-icon w-12 h-12 bg-blue-600 rounded-lg flex items-center justify-center cursor-pointer"
+            >
+              <svg
+                class="w-6 h-6 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                />
+              </svg>
+            </div>
+            <div
+              class="social-icon w-12 h-12 bg-gradient-to-br from-purple-600 to-pink-500 rounded-lg flex items-center justify-center cursor-pointer"
+            >
+              <svg
+                class="w-6 h-6 text-white"
+                fill="currentColor"
+                viewBox="0 0 24 24"
+              >
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
+                />
+              </svg>
+            </div>
+          </div>
+        </div>
+
+        <!-- Cards Grid -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-16">
+          <!-- Card 1: It's The Weekend -->
+          <div class="card rounded-2xl overflow-hidden h-[415px] w-[415px]">
+            <img
+              src="/assets/images/backgrounds/first.png"
+              alt="It's The Weekend"
+            />
+          </div>
+
+          <!-- Card 2: Greenlight -->
+          <div class="card rounded-2xl overflow-hidden h-[415px] w-[415px]">
+            <img
+              src="/assets/images/backgrounds/business.png"
+              alt="Greenlight"
+            />
+          </div>
+
+          <!-- Card 3: Greenlight Digital Circle -->
+          <div
+            class="card rounded-2xl overflow-hidden relative bg-[#AEE9B6] h-[415px] w-[415px]"
+          >
+            <!-- align-center -->
+            <img
+              src="/assets/images/backgrounds/group370.png"
+              alt="Greenlight Digital Circle"
+              class="absolute top-1/2 left-1/2 transform -translate-x-1/2 -translate-y-1/2"
+            />
+          </div>
+
+          <!-- Card 4: Physical Store -->
+          <div class="card rounded-2xl overflow-hidden h-[415px] w-[415px]">
+            <img
+              src="/assets/images/backgrounds/sign-mint.png"
+              alt="Physical Store"
+            />
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="custom-teal text-white relative overflow-hidden">
+      <!-- Curved border design -->
+      <!-- <div class="absolute top-0 right-0 w-2/3 h-full">
+        <svg viewBox="0 0 1293 448" class="w-full h-full">
+          <path
+            d="M 50,0 Q 0,150 50,300 L 400,300 L 400,0 Z"
+            fill="none"
+            stroke="#90faa0"
+            stroke-width="2"
+          />
+        </svg>
+      </div> -->
+
+      <div
+        class="xl:mx-[100px] lg:mx-[50px] mx-[20px] mx-auto p-8 relative z-10"
+      >
+        <div class="grid grid-cols-2 lg:grid-cols-3 gap-8 lg:gap-16">
+          <!-- Left Side - Contact Info -->
+          <div class="space-y-6">
+            <h2 class="text-5xl lg:text-6xl font-bold light-green mb-6">
+              Let's talk
+            </h2>
+
+            <p class="text-gray-200 text-lg leading-relaxed mb-6">
+              If you have any questions or would like to get started, get in
+              touch using our form and a member of our team will be in touch as
+              soon as possible.
+            </p>
+
+            <p class="text-gray-200 text-lg mb-6">
+              Alternatively, you can reach us via:
+            </p>
+
+            <div class="space-y-4">
+              <!-- Email -->
+              <div class="flex items-center gap-3">
+                <svg
+                  class="w-5 h-5 text-gray-300"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M1.5 8.67v8.58a3 3 0 003 3h15a3 3 0 003-3V8.67l-8.928 5.493a3 3 0 01-3.144 0L1.5 8.67z"
+                  />
+                  <path
+                    d="M22.5 6.908V6.75a3 3 0 00-3-3h-15a3 3 0 00-3 3v.158l9.714 5.978a1.5 1.5 0 001.572 0L22.5 6.908z"
+                  />
+                </svg>
+                <span class="text-gray-200">info@greenlight-digital.co.uk</span>
+              </div>
+
+              <!-- Phone -->
+              <div class="flex items-center gap-3">
+                <svg
+                  class="w-5 h-5 text-gray-300"
+                  fill="currentColor"
+                  viewBox="0 0 24 24"
+                >
+                  <path
+                    d="M1.5 4.5a3 3 0 013-3h1.372c.86 0 1.653.349 2.121 1.006l1.837 2.175a1.5 1.5 0 01-.11 1.906L8.909 7.5A11.97 11.97 0 0016.5 15.09l.913-.811a1.5 1.5 0 011.906-.11l2.175 1.837A1.5 1.5 0 0122.5 17.57V19a3 3 0 01-3 3h-3.192a48.424 48.424 0 01-7.681-1.208C3.497 19.394 1.5 15.728 1.5 11.728V4.5z"
+                  />
+                </svg>
+                <span class="text-gray-200">01234 567 890</span>
+              </div>
+            </div>
+
+            <!-- Social Media Icons -->
+            <div class="flex gap-4 pt-4">
+              <div
+                class="w-8 h-8 text-gray-300 hover:text-white cursor-pointer transition-colors"
+              >
+                <svg fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+                  />
+                </svg>
+              </div>
+              <div
+                class="w-8 h-8 text-gray-300 hover:text-white cursor-pointer transition-colors"
+              >
+                <svg fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                  />
+                </svg>
+              </div>
+              <div
+                class="w-8 h-8 text-gray-300 hover:text-white cursor-pointer transition-colors"
+              >
+                <svg fill="currentColor" viewBox="0 0 24 24">
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
+                  />
+                </svg>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Side - Contact Form -->
+          <div class="relative">
+            <div
+              class="border-[11px] xl:w-[1400px] border-light-green rounded-[67px] p-8 bg-transparent"
+            >
+              <form class="space-y-6 max-w-[1000px]">
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                  <!-- Left Column -->
+                  <div class="space-y-6">
+                    <!-- Name -->
+                    <div>
+                      <label class="block text-white text-sm font-medium mb-2"
+                        >Name</label
+                      >
+                      <input
+                        type="text"
+                        class="w-full bg-transparent border border-gray-400 rounded-lg px-4 py-3 text-white placeholder-gray-400 focus:border-light-green focus:outline-none transition-colors"
+                      />
+                    </div>
+
+                    <!-- Email -->
+                    <div>
+                      <label class="block text-white text-sm font-medium mb-2"
+                        >Email</label
+                      >
+                      <input
+                        type="email"
+                        class="w-full bg-transparent border border-gray-400 rounded-lg px-4 py-3 text-white placeholder-gray-400 focus:border-light-green focus:outline-none transition-colors"
+                      />
+                    </div>
+
+                    <!-- Telephone -->
+                    <div>
+                      <label class="block text-white text-sm font-medium mb-2"
+                        >Telephone</label
+                      >
+                      <input
+                        type="tel"
+                        class="w-full bg-transparent border border-gray-400 rounded-lg px-4 py-3 text-white placeholder-gray-400 focus:border-light-green focus:outline-none transition-colors"
+                      />
+                    </div>
+                  </div>
+
+                  <!-- Right Column - Message -->
+                  <div class="flex flex-col">
+                    <label class="block text-white text-sm font-medium mb-2"
+                      >Message</label
+                    >
+                    <textarea
+                      rows="8"
+                      class="flex-1 bg-transparent border border-gray-400 rounded-lg px-4 py-3 text-white placeholder-gray-400 focus:border-light-green focus:outline-none transition-colors resize-none"
+                    ></textarea>
+                  </div>
+                </div>
+
+                <!-- Submit Button -->
+                <div class="flex justify-end">
+                  <button
+                    type="submit"
+                    class="light-green-bg text-black px-8 py-3 rounded-lg font-semibold hover:opacity-90 transition-opacity"
+                  >
+                    Submit
+                  </button>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Footer Bottom Section -->
+      <div class="border-t border-gray-600 mt-16">
+        <div class="xl:mx-[100px] lg:mx-[50px] mx-[20px] mx-auto p-8">
+          <div
+            class="flex flex-col lg:flex-row justify-between items-start lg:items-center gap-8"
+          >
+            <!-- Logo -->
+            <div>
+              <img
+                src="/assets/logo.png"
+                alt="Greenlight Digital Logo"
+                class="w-[400px] h-[85px]"
+              />
+            </div>
+
+            <div class="flex flex-col gap-4 lg:gap-6">
+              <!-- Navigation Links -->
+              <div class="flex flex-wrap gap-8 lg:gap-12">
+                <a
+                  href="#"
+                  class="text-gray-200 hover:text-white transition-colors"
+                  >Our Websites</a
+                >
+                <a
+                  href="#"
+                  class="text-gray-200 hover:text-white transition-colors"
+                  >About Us</a
+                >
+                <a
+                  href="#"
+                  class="text-gray-200 hover:text-white transition-colors"
+                  >Giving Back</a
+                >
+                <a
+                  href="#"
+                  class="text-gray-200 hover:text-white transition-colors"
+                  >Reviews</a
+                >
+                <a
+                  href="#"
+                  class="text-gray-200 hover:text-white transition-colors"
+                  >Talk To Us</a
+                >
+              </div>
+
+              <!-- Contact Info -->
+              <div class="flex items-center gap-6">
+                <div class="flex items-center gap-2">
+                  <svg
+                    class="w-4 h-4 light-green"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M1.5 8.67v8.58a3 3 0 003 3h15a3 3 0 003-3V8.67l-8.928 5.493a3 3 0 01-3.144 0L1.5 8.67z"
+                    />
+                    <path
+                      d="M22.5 6.908V6.75a3 3 0 00-3-3h-15a3 3 0 00-3 3v.158l9.714 5.978a1.5 1.5 0 001.572 0L22.5 6.908z"
+                    />
+                  </svg>
+                  <span class="text-gray-200 text-sm"
+                    >info@greenlight-digital.co.uk</span
+                  >
+                </div>
+
+                <div class="flex items-center gap-2">
+                  <svg
+                    class="w-4 h-4 light-green"
+                    fill="currentColor"
+                    viewBox="0 0 24 24"
+                  >
+                    <path
+                      d="M1.5 4.5a3 3 0 013-3h1.372c.86 0 1.653.349 2.121 1.006l1.837 2.175a1.5 1.5 0 01-.11 1.906L8.909 7.5A11.97 11.97 0 0016.5 15.09l.913-.811a1.5 1.5 0 011.906-.11l2.175 1.837A1.5 1.5 0 0122.5 17.57V19a3 3 0 01-3 3h-3.192a48.424 48.424 0 01-7.681-1.208C3.497 19.394 1.5 15.728 1.5 11.728V4.5z"
+                    />
+                  </svg>
+                  <span class="text-gray-200 text-sm">01234 567 890</span>
+                </div>
+
+                <!-- Social Media Icons -->
+                <div class="flex gap-3">
+                  <div
+                    class="w-6 h-6 text-gray-300 hover:text-white cursor-pointer transition-colors"
+                  >
+                    <svg fill="currentColor" viewBox="0 0 24 24">
+                      <path
+                        d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"
+                      />
+                    </svg>
+                  </div>
+                  <div
+                    class="w-6 h-6 text-gray-300 hover:text-white cursor-pointer transition-colors"
+                  >
+                    <svg fill="currentColor" viewBox="0 0 24 24">
+                      <path
+                        d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"
+                      />
+                    </svg>
+                  </div>
+                  <div
+                    class="w-6 h-6 text-gray-300 hover:text-white cursor-pointer transition-colors"
+                  >
+                    <svg fill="currentColor" viewBox="0 0 24 24">
+                      <path
+                        d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"
+                      />
+                    </svg>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Bottom Links -->
+          <div
+            class="flex flex-col md:flex-row justify-between items-center mt-8 pt-8 border-t border-gray-600"
+          >
+            <div class="flex gap-8 mb-4 md:mb-0">
+              <a
+                href="#"
+                class="text-gray-400 hover:text-white text-sm transition-colors"
+                >Privacy Policy</a
+              >
+              <a
+                href="#"
+                class="text-gray-400 hover:text-white text-sm transition-colors"
+                >Terms & Conditions</a
+              >
+            </div>
+            <p class="text-gray-400 text-sm">Green Light Digital 2024</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JAVASCRIPT FOR MOBILE MENU -->
+    <script>
+      // Mobile menu toggle functionality
+      document.addEventListener("DOMContentLoaded", function () {
+        const mobileMenuButton = document.querySelector(".mobile-menu-button");
+        const mobileMenu = document.querySelector(".mobile-menu");
+
+        mobileMenuButton.addEventListener("click", function () {
+          const isExpanded =
+            mobileMenuButton.getAttribute("aria-expanded") === "true";
+
+          // Toggle aria-expanded
+          mobileMenuButton.setAttribute("aria-expanded", !isExpanded);
+
+          // Toggle mobile menu visibility
+          if (isExpanded) {
+            mobileMenu.classList.add("hidden");
+          } else {
+            mobileMenu.classList.remove("hidden");
+          }
+        });
+
+        // Close mobile menu when clicking on a link
+        const mobileMenuLinks = document.querySelectorAll(".mobile-menu a");
+        mobileMenuLinks.forEach((link) => {
+          link.addEventListener("click", function () {
+            mobileMenu.classList.add("hidden");
+            mobileMenuButton.setAttribute("aria-expanded", "false");
+          });
+        });
+
+        // Smooth scrolling for anchor links
+        document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+          anchor.addEventListener("click", function (e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute("href"));
+            if (target) {
+              target.scrollIntoView({
+                behavior: "smooth",
+                block: "start",
+              });
+            }
+          });
+        });
+      });
+    </script>
+
+    <script>
+      const $slider = $("#slider");
+      const slider = document.getElementById("slider");
+      const $prev = $("#prevBtn");
+      const $next = $("#nextBtn");
+      let scrollAmount = 0;
+
+      // Read gap robustly (fallback to 24 if not present)
+      function getGap(el) {
+        const gs = getComputedStyle(el);
+        const gap =
+          gs.getPropertyValue("gap") ||
+          gs.getPropertyValue("column-gap") ||
+          "24px";
+        return parseFloat(gap);
+      }
+
+      function getMaxScroll() {
+        // container width (visible viewport for slider) & content total width
+        const containerWidth = slider.parentElement.clientWidth;
+        const contentWidth = slider.scrollWidth;
+        return Math.max(contentWidth - containerWidth, 0);
+      }
+
+      function updateButtons() {
+        const max = getMaxScroll();
+        if (scrollAmount <= 0) {
+          $prev
+            .attr("disabled", true)
+            .addClass("opacity-50 cursor-not-allowed");
+        } else {
+          $prev
+            .attr("disabled", false)
+            .removeClass("opacity-50 cursor-not-allowed");
+        }
+
+        if (scrollAmount >= max) {
+          $next
+            .attr("disabled", true)
+            .addClass("opacity-50 cursor-not-allowed");
+        } else {
+          $next
+            .attr("disabled", false)
+            .removeClass("opacity-50 cursor-not-allowed");
+        }
+      }
+
+      function stepForward() {
+        const card = slider.querySelector(".card");
+        if (!card) return;
+        const gap = getGap(slider);
+        const step = card.offsetWidth + gap;
+        scrollAmount = Math.min(scrollAmount + step, getMaxScroll());
+        slider.style.transform = `translateX(-${scrollAmount}px)`;
+        updateButtons();
+      }
+
+      function stepBack() {
+        const card = slider.querySelector(".card");
+        if (!card) return;
+        const gap = getGap(slider);
+        const step = card.offsetWidth + gap;
+        scrollAmount = Math.max(scrollAmount - step, 0);
+        slider.style.transform = `translateX(-${scrollAmount}px)`;
+        updateButtons();
+      }
+
+      $next.on("click", stepForward);
+      $prev.on("click", stepBack);
+
+      // keep state correct on resize
+      window.addEventListener("resize", () => {
+        const max = getMaxScroll();
+        if (scrollAmount > max) scrollAmount = max;
+        slider.style.transform = `translateX(-${scrollAmount}px)`;
+        updateButtons();
+      });
+
+      // init
+      updateButtons();
+    </script>
+
+    <script>
+      $(document).ready(function () {
+        // Animate features on page load
+        $(".feature-item").each(function (index) {
+          $(this)
+            .delay(300 * index)
+            .animate(
+              {
+                opacity: 1,
+              },
+              600
+            )
+            .removeClass("translate-y-8");
+        });
+
+        // Add hover effects
+        $(".feature-item").hover(
+          function () {
+            $(this).addClass(
+              "transform scale-105 transition-transform duration-300"
+            );
+          },
+          function () {
+            $(this).removeClass(
+              "transform scale-105 transition-transform duration-300"
+            );
+          }
+        );
+
+        // Add click animation
+        $(".feature-item").click(function () {
+          $(this).addClass(
+            "transform scale-95 transition-transform duration-150"
+          );
+          setTimeout(() => {
+            $(this).removeClass(
+              "transform scale-95 transition-transform duration-150"
+            );
+          }, 150);
+        });
+      });
+    </script>
+
+    <script>
+      document.addEventListener("DOMContentLoaded", () => {
+        const container = document.getElementById("testimonialContainer");
+        const prevBtn = document.getElementById("prevBtn2");
+        const nextBtn = document.getElementById("nextBtn2");
+
+        let currentIndex = 0;
+
+        // Cards
+        const cards = container.children;
+        const cardCount = cards.length;
+
+        // Width of 1 card including gap
+        function getCardWidth() {
+          return cards[0].offsetWidth + 32; // 32px = Tailwind gap-8
+        }
+
+        // Move slider
+        function updateSlider() {
+          const cardWidth = getCardWidth();
+          container.style.transform = `translateX(-${
+            currentIndex * cardWidth
+          }px)`;
+        }
+
+        // Next
+        nextBtn.addEventListener("click", () => {
+          const visibleCards = Math.floor(
+            container.parentElement.offsetWidth / getCardWidth()
+          );
+
+          if (currentIndex < cardCount - visibleCards) {
+            currentIndex++;
+            updateSlider();
+          }
+        });
+
+        // Prev
+        prevBtn.addEventListener("click", () => {
+          if (currentIndex > 0) {
+            currentIndex--;
+            updateSlider();
+          }
+        });
+
+        // Resize responsiveness
+        window.addEventListener("resize", updateSlider);
+      });
+    </script>
+  </body>
+</html>

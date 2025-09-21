@@ -1,0 +1,143 @@
+/* Smooth scrolling */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom animations */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-fadeInUp {
+  animation: fadeInUp 0.6s ease-out;
+}
+
+/* Mobile menu transition */
+.mobile-menu {
+  transition: all 0.3s ease-in-out;
+}
+.feature-bg {
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+/* Card background and image styling */
+.card-bg {
+  background: #ffffff;
+  border-radius: 24px;
+}
+.card-shadow {
+  box-shadow: 0px 0px 49.5px 0px #00000096;
+}
+.founder-image {
+  float: left;
+  shape-outside: url("/assets/images/danielBrown.png");
+  shape-margin: 20px;
+  /* width: 400px;
+  height: 600px; */
+  object-fit: cover;
+  object-position: center right;
+}
+@media (max-width: 1024px) {
+  .founder-image {
+    float: none;
+    shape-outside: none;
+    clip-path: none;
+    width: auto;
+    height: auto;
+  }
+}
+.content-wrapper {
+  overflow: hidden;
+}
+
+/* social media section */
+
+.social-icon {
+  transition: transform 0.2s ease;
+}
+.social-icon:hover {
+  transform: scale(1.1);
+}
+.card {
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1),
+    0 10px 10px -5px rgba(0, 0, 0, 0.04);
+}
+
+/* footer */
+.custom-teal {
+  background-color: #0f2f2f;
+}
+.light-green {
+  color: #90faa0;
+}
+.light-green-bg {
+  background-color: #90faa0;
+}
+.border-light-green {
+  border-color: #90faa0;
+}
+
+/* hero section */
+.hero-bg {
+  background: linear-gradient(135deg, #4c1d95 0%, #5b21b6 50%, #6d28d9 100%);
+}
+.light-green {
+  color: #90faa0;
+}
+.light-green-bg {
+  background-color: #90faa0;
+}
+.rotate-text {
+  animation: rotate 20s linear infinite;
+}
+@keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+.bounce-arrow {
+  animation: bounce 2s infinite;
+}
+@keyframes bounce {
+  0%,
+  20%,
+  50%,
+  80%,
+  100% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-10px);
+  }
+  60% {
+    transform: translateY(-5px);
+  }
+}
+.phone-float {
+  animation: float 6s ease-in-out infinite;
+}
+@keyframes float {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
